@@ -1,7 +1,7 @@
 const NotFoundPage = () => {
     return (
         <h3>
-            Movie does not found
+            Page not found!
         </h3>
     );
 }
