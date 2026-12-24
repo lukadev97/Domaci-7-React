@@ -59,7 +59,7 @@ const Navigation = () => {
                             </Nav.Link>
                         </Nav>
 
-                        <Form className="d-flex flex-column flex-sm-row gap-2 mt-3 mt-lg-0">
+                        <Form className="d-flex flex-column flex-sm-row gap-2 mt-3 mt-lg-0" onSubmit={(event) => event.preventDefault()}>
                             <Form.Control
                                 type="search"
                                 placeholder="Search..."
@@ -69,6 +69,7 @@ const Navigation = () => {
                             />
 
                             <Button
+                                type="button"
                                 variant="outline-light"
                                 className="rounded-3 px-4"
                                 onClick={searchMovies}

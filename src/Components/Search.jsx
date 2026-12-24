@@ -10,7 +10,7 @@ const Search = () => {
 
     return (
         <>
-            <Form className="bg-dark text-white">
+            <Form className="bg-dark text-white" onSubmit={(event) => event.preventDefault()}>
                 <Container className="p-5">
                     <Form.Group className="mb-1" controlId="formBasicTerm">
                         <Form.Label>Movie title</Form.Label>
